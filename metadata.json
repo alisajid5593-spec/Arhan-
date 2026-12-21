@@ -1,0 +1,6 @@
+{
+  "name": "Simran's 15th Birthday Adventure",
+  "description": "A magical interactive 15th birthday adventure created with love for Simran Khatoon by Arhan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
